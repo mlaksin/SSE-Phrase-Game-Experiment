@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 313.08 31.81">
+  <defs>
+    <style>
+      .cls-1 {
+        isolation: isolate;
+      }
+
+      .cls-2 {
+        fill: #6aad44;
+        mix-blend-mode: multiply;
+        opacity: .27;
+      }
+    </style>
+  </defs>
+  <g class="cls-1">
+    <g id="Layer_1" data-name="Layer 1">
+      <ellipse class="cls-2" cx="156.54" cy="15.91" rx="156.54" ry="15.91"/>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <title>Match</title>
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=Edge">
+    <meta name="renderer" content="webkit">
+    <meta name="robots" content="index,follow">
+    <meta name="viewport" content="width=device-width">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+    <img class="main-bg-1" preload="auto" src="SSE_MatchGame_BG_Day.png" />
+    <img class="main-bg-2" preload="auto" src="SSE_MatchGame_BG_Beach.png" />
+    <img class="main-bg-3" preload="auto" src="SSE_MatchGame_BG_Rainforest.png" />
+    <img class="main-bg-4" preload="auto" src="SSE_MatchGame_BG_Mountains.png" />
+    <audio src="try-again.wav" id="try-again"></audio>
+    <audio src="SSE_AUD_ThatsRight.mp3" id="thats-right"></audio>
+    <audio src="SSE_AUD_GoodJob.mp3" id="good-job"></audio>
+    <audio src="Abby_Laugh_short.mp3" id="yay"></audio>
+    <header>
+        <audio id="start"></audio>
+    </header>
+    <template>
+        <main class="out">
+            <header>
+                <div>
+                    <img src="SSE_MatchGame_Coin.svg"/>
+                    <span></span>
+                </div>
+                <main>
+					<img />
+				</main>
+                <audio></audio>
+                <button></button>
+                <audio class="green" src="assets/instructions-pic_to-word.mp3"></audio>
+            </header>
+            <footer>
+                <section>
+                    <main>
+                        <img>
+                    </main>
+                    <audio></audio>
+                </section>
+                <section>
+                    <main>
+                        <img>
+                    </main>
+                    <audio></audio>
+                </section>
+                <section>
+                    <main>
+                        <img>
+                    </main>
+                    <audio></audio>
+                </section>
+                <section>
+                    <main>
+                        <img>
+                    </main>
+                    <audio></audio>
+                </section>
+            </footer>
+            <svg>
+                <line />
+            </svg>
+        </main>
+    </template>
+    <footer class="out">
+        <audio id="end"></audio>
+        <div>
+            <img class="coin" src="SSE_MatchGame_EndScreen_coin.svg"/>
+            <span class="materialize"></span>
+        </div>
+        <img class="shadow" src="SSE_MatchGame_EndScreen_coinshadow.svg"/>
+    </footer>
+    <div id="mask">
+        <img src="play-button.svg">
+    </div>
+    <script src="data/data.js"></script>
+    <script type="module" src="index.js"></script>
+</body>
+
+</html>
